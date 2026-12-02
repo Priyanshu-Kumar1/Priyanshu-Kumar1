@@ -13,24 +13,24 @@
 <img src="https://komarev.com/ghpvc/?username=Priyanshu-Kumar1&label=Profile%20views&color=14303A&style=for-the-badge" alt="Profile views" />
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="plate-about.svg"><img src="plate-about.svg" alt="About me" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="bar-about.svg"><img src="bar-about.svg" alt="About me" width="100%"></picture>
 
 I build cost-efficient LLM systems and scalable backends, with a focus on self-hosted inference (Transformers, vLLM, Ollama), RAG and agentic workflows. Currently a Python Developer at **Double9 Books**, Noida.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="plate-work.svg"><img src="plate-work.svg" alt="What I work on" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="bar-work.svg"><img src="bar-work.svg" alt="What I work on" width="100%"></picture>
 
 - LLM inference & optimization (vLLM, Ollama, quantization)
 - RAG and agentic workflows
 - High-concurrency backends (Django, FastAPI)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="plate-highlights.svg"><img src="plate-highlights.svg" alt="Highlights" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="bar-highlights.svg"><img src="bar-highlights.svg" alt="Highlights" width="100%"></picture>
 
 - Architected an AI translation pipeline at Double9 Books that cut per-book cost by 92% ($6.00 → $0.48)
 - Built an automated proofreading system (Cython + difflib) that reduced manual processing time by 40%
 - Built portals serving 20,000+ students at 10,000+ RPS peak (Next.js, Django REST Framework)
 - Two merit-based bonuses within 8 months for AI work
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="plate-projects.svg"><img src="plate-projects.svg" alt="Featured projects" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="bar-projects.svg"><img src="bar-projects.svg" alt="Featured projects" width="100%"></picture>
 
 | Project | Description | Stack |
 |---|---|---|
@@ -38,7 +38,7 @@ I build cost-efficient LLM systems and scalable backends, with a focus on self-h
 | [Utkrishi](https://github.com/Priyanshu-Kumar1/Utkrishi) | Farmer-to-consumer marketplace with voice listing via a custom NER model and a recommendation engine | `Django` `Kivy` `PyTorch` `Firebase` |
 | [Utkrishi-Fast-API-NER](https://github.com/Priyanshu-Kumar1/Utkrishi-Fast-API-NER) | FastAPI microservice extracting agricultural entities with a custom spaCy model | `FastAPI` `spaCy` |
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="plate-stack.svg"><img src="plate-stack.svg" alt="Tech stack" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="bar-stack.svg"><img src="bar-stack.svg" alt="Tech stack" width="100%"></picture>
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,django,nextjs,react,nodejs,docker,aws,postgres,firebase,git,java,cpp,js&theme=light" alt="Tech stack icons" />
@@ -50,11 +50,11 @@ I build cost-efficient LLM systems and scalable backends, with a focus on self-h
 
 **Tools:** `vLLM` `Ollama` `FastAPI` `Django` `Next.js` `React` `Node.js` `Docker` `AWS` `PostgreSQL` `Firebase` `Git`
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="plate-education.svg"><img src="plate-education.svg" alt="Education" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="bar-education.svg"><img src="bar-education.svg" alt="Education" width="100%"></picture>
 
 B.Tech, Computer Science & Engineering: SRM Institute of Science and Technology (CGPA 8.16, 2021–2025)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="plate-room.svg"><img src="plate-room.svg" alt="The README room" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="bar-room.svg"><img src="bar-room.svg" alt="The README room" width="100%"></picture>
 
 <div align="center">
 
