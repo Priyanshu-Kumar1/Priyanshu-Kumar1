@@ -58,7 +58,7 @@ B.Tech, Computer Science & Engineering: SRM Institute of Science and Technology 
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="room.svg"><img src="room.svg" alt="Priyanshu Kumar's README room: a lab with a wall screen, server rack, project posters, and Atlas sitting in an armchair" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="room-standing.svg"><img src="room-standing.svg" alt="Priyanshu Kumar's README room: a lab with a wall screen, server rack, project posters, and Atlas sitting in an armchair" width="100%"></picture>
 
 </div>
 
