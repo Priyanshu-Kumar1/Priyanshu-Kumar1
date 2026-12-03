@@ -1,5 +1,5 @@
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="atlas-banner.svg"><img src="atlas-banner.svg" alt="Priyanshu Kumar, Python Developer to AI/ML Engineer, with Atlas the lab assistant" width="100%"></picture></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="atlas-banner.svg"><img src="atlas-banner.svg" alt="Priyanshu Kumar, AI/ML Engineer | Python Developer, with Atlas the lab assistant" width="100%"></picture></p>
 
 <p align="center">
 <a href="https://github.com/Priyanshu-Kumar1">
