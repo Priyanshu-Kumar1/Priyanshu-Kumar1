@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 28" width="132" height="28" role="img" aria-label="EMAIL">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 20" width="76" height="20" role="img" aria-label="EMAIL"><!-- native 20px high, 11px text: exactly the size of the views counter next to it -->
   <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
-  <rect width="132" height="28" rx="2" fill="#0f1b24"/><rect width="132" height="28" rx="2" fill="url(#g)"/>
-  <g transform="translate(11 6) scale(.67)" fill="#8ff0e3" stroke="#8ff0e3"><g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="M3 7.5l9 6.5 9-6.5"/></g></g>
-  <text x="34" y="18" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" font-weight="700" letter-spacing="1.1" fill="#8ff0e3" stroke="none">EMAIL</text></svg>
+  <rect width="76" height="20" rx="2" fill="#0f1b24"/><rect width="76" height="20" rx="2" fill="url(#g)"/>
+  <g transform="translate(7 4) scale(.5)" fill="#8ff0e3" stroke="#8ff0e3"><g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="M3 7.5l9 6.5 9-6.5"/></g></g>
+  <text x="25" y="14" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" fill="#8ff0e3" stroke="none">EMAIL</text></svg>

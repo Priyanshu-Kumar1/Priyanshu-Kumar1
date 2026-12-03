@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-<a href="https://linkedin.com/in/priyanshukr1/"><img src="pill-linkedin.svg" alt="LinkedIn" height="28" /></a>&nbsp;
-<a href="mailto:priyanshukumar5557@gmail.com"><img src="pill-email.svg" alt="Email" height="28" /></a>&nbsp;
-<img src="https://hits.sh/github.com/Priyanshu-Kumar1.svg?style=flat-square&label=VIEWS&color=2f8896&labelColor=0f1b24&extraCount=27" alt="Profile views" height="28" />
+<a href="https://linkedin.com/in/priyanshukr1/"><img src="pill-linkedin.svg" alt="LinkedIn" /></a>&nbsp;
+<a href="mailto:priyanshukumar5557@gmail.com"><img src="pill-email.svg" alt="Email" /></a>&nbsp;
+<img src="https://hits.sh/github.com/Priyanshu-Kumar1.svg?style=flat-square&label=VIEWS&color=2f8896&labelColor=0f1b24&extraCount=24" alt="Profile views" />
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="bar-about.svg"><img src="bar-about.svg" alt="About me" width="100%"></picture>
