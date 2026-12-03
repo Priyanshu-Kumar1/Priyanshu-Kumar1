@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-<a href="https://linkedin.com/in/priyanshukr1/"><img src="https://img.shields.io/badge/LinkedIn-2F8896?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:priyanshukumar5557@gmail.com"><img src="https://img.shields.io/badge/Email-0F1B24?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=Priyanshu-Kumar1&label=Profile%20views&color=14303A&style=for-the-badge" alt="Profile views" />
+<a href="https://linkedin.com/in/priyanshukr1/"><img src="pill-linkedin.svg" alt="LinkedIn" height="28" /></a>&nbsp;
+<a href="mailto:priyanshukumar5557@gmail.com"><img src="pill-email.svg" alt="Email" height="28" /></a>&nbsp;
+<img src="https://hits.sh/github.com/Priyanshu-Kumar1.svg?style=for-the-badge&label=VIEWS&color=2f8896&labelColor=0f1b24&extraCount=33" alt="Profile views" height="28" />
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="bar-about.svg"><img src="bar-about.svg" alt="About me" width="100%"></picture>
@@ -64,6 +64,3 @@ B.Tech, Computer Science & Engineering: SRM Institute of Science and Technology 
 
 <!-- Interactive lab (the full 3D version): [Open the interactive lab](https://priyanshu-kumar1.github.io/portfolio/) -->
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2f8896,100:0f1b24&section=footer" alt="footer" />
-</p>
